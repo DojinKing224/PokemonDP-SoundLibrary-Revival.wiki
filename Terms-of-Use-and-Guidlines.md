@@ -1,0 +1,1 @@
+On this GitHub revival, this must be read before audio is in use. We do not allow speakers of audio, neither does the Pokémon Team. Remember that before continuation.
