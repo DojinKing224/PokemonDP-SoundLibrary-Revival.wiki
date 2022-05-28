@@ -1,0 +1,2 @@
+Thank you for visiting the Pokémon DP Sound Library originally.. We will be reviving the service on June 31, 2022, at 9:00 a.m. UTC. You will be able to stream or download the sound data after this date. You can access the old service website to view the Terms of Use and Guidelines after the closure of Pokémon DP Sound Library. Please make sure to follow the latest Terms of Use and Guidelines when using the sound data. We would like to take this opportunity to thank you to everyone who has supported us since service shutdown.
+-Nautical Nonsense Team
